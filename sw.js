@@ -1,6 +1,6 @@
 /* Storyboard — service worker per l'uso offline.
    A ogni nuova versione cambia CACHE: l'app scarica i file aggiornati e cancella i vecchi. */
-const CACHE = 'storyboard-v1.2';
+const CACHE = 'storyboard-v1.3';
 const FILES = ['./', './index.html', './manifest.json',
   './icons/apple-touch-icon.png', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-512-maskable.png'];
 
